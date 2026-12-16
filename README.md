@@ -1,583 +1,219 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=250&section=header&text=Max%20Wu&desc=Technical%20PM%20%7C%20AI%20Automation%20%7C%20Builder&fontSize=70&fontAlign=50&fontAlignY=40&descSize=20&descAlign=50&descAlignY=60&animation=twinkling"/>
+  <img src="assets/header.svg" width="100%" alt="Max Wu — technical PM by day, product builder by night"/>
 </div>
 
 <div align="center">
-  
-  <a href="https://linkedin.com/in/tzu-hui-wu-532109151" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://medium.com/wuthmax" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-Read_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-  </a>
-  <a href="mailto:wuthmax@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 
-  <br/><br/>
-
-  <p>
-    <img src="https://img.shields.io/badge/Role-Technical_Consulting-A833F7?style=for-the-badge&logo=minutemailer&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Focus-AI_%26_Automation-FF6B6B?style=for-the-badge&logo=openai&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Industry-FinTech_%26_Banking-00C7B7?style=for-the-badge&logo=bank&logoColor=white"/>
-  </p>
-
-   <img src="https://komarev.com/ghpvc/?username=wutiger555&label=Profile%20Views&color=A833F7&style=flat-square" alt="Profile Views"/>
+<a href="https://nextcup.tw"><img src="https://img.shields.io/badge/NextCup-nextcup.tw-C4622D?style=for-the-badge&logo=buymeacoffee&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/%E8%87%AA%E5%9B%9E-%E5%90%B3-532109151/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://medium.com/wuthmax"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+<a href="mailto:wuthmax@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=wutiger555&label=views&color=5646ff&style=for-the-badge"/>
 
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
+I'm a backend engineer turned PMP-certified technical PM. By day I coordinate vendors, test cycles and go-lives on a large core-banking transformation in Taiwan. By night I build products end to end: design, code, infra, launch, support.
 
-```typescript
-const max = {
-  role: "Technical Consultant @ Global Advisory Firm",
-  title: "PMP® Certified Project Manager",
-  location: "Taiwan 🇹🇼",
-  currentMission: "Leading subsystem delivery in core banking transformation",
+These days most of that happens with AI coding agents beside me, which is how one person keeps three products moving.
 
-  careerJourney: {
-    past: "Backend Engineer → Building scalable systems",
-    present: "Technical PM → Managing vendors & go-live",
-    approach: "Engineer's mindset meets PM discipline"
-  },
-
-  superpowers: [
-    "🤖 AI-powered automation (Claude, ChatGPT, Cursor)",
-    "🛠️ Building internal tools to streamline workflows",
-    "🔗 Bridging technical teams & business stakeholders",
-    "📊 Creating dashboards nobody asked for (but everyone uses)"
-  ],
-
-  philosophy: "If it's repetitive, automate it. If it's complex, simplify it.",
-  funFact: "I code side projects at night to keep my engineering skills sharp 💻"
-};
-```
-
-<div align="center">
-
-### 🎯 My Unique Position
-
-```mermaid
-graph LR
-    A[Backend Engineering<br/>Background] --> B[Technical<br/>Consulting]
-    B --> C[Project<br/>Management]
-    C --> D[AI-Powered<br/>Automation]
-    D --> E[Efficient<br/>Delivery]
-    style B fill:#A833F7,color:#fff
-    style D fill:#ff6b6b,color:#fff
-```
-
-</div>
-
-<details>
-<summary><b>🎯 What I'm Currently Focused On</b></summary>
 <br/>
 
-- 🏦 **Day Job:** Managing vendor teams & coordinating subsystem go-live for Taiwan's largest core banking modernization
-- 🤖 **Automation Obsession:** Building AI-powered tools to automate reporting, status tracking, and repetitive PM tasks
-- 📊 **Dashboard Mania:** Creating Redmine/JIRA dashboards that transform chaos into clarity
-- 📱 **Side Projects:** Launching **Bubly** (AI social assistant) and maintaining **Aura** to stay hands-on with modern tech
-- ✍️ **Knowledge Sharing:** Writing about [AI-assisted project management](https://medium.com/wuthmax) on Medium
-- 🌱 **Learning:** Exploring prompt engineering, workflow automation, and Go
+## ☕ Now shipping
 
-</details>
+<a href="https://nextcup.tw"><img src="assets/nextcup.png" width="100%" alt="NextCup — invite-only coffee chat community"/></a>
 
-<details>
-<summary><b>💬 Ask Me About</b></summary>
-<br/>
-
-- 🎯 **Managing technical projects** in highly regulated industries (banking, finance)
-- 🤖 **Using AI tools** (Claude, ChatGPT, Cursor) to automate PM workflows
-- 🏗️ **Bridging the gap** between business stakeholders and engineering teams
-- 📊 **Building dashboards** that actually get used (Redmine, Power BI, custom tools)
-- 🔄 **Career transition** from Backend Engineer → Technical Consultant → PM
-- 🚀 **Side project development** while maintaining a demanding full-time role
-
-</details>
-
-<details>
-<summary><b>🛠️ Tools I Use Daily to Stay Productive</b></summary>
-<br/>
-
-**AI & Automation:**
-- 🤖 **Claude / ChatGPT / Cursor** - Code generation, documentation, problem-solving
-- 🔄 **Python Scripts** - Automating data extraction, report generation, status updates
-- 📝 **Notion AI / Obsidian** - Knowledge management and meeting notes
-
-**Project Management:**
-- 📋 **JIRA / Redmine** - Issue tracking (with custom automation scripts)
-- 📊 **Power BI / Looker** - Creating real-time project dashboards
-- 🎨 **Miro / Figma** - Workshops and process mapping
-- 📅 **MS Project** - Timeline and resource planning
-
-**Development (Side Projects):**
-- 💻 **VS Code + GitHub Copilot** - Fast prototyping
-- 🔥 **Firebase / Supabase** - Quick backend setup
-- 🚀 **Vercel / Netlify** - Instant deployments
-
-</details>
-
----
-
-## 🚀 Featured Projects
-
-> **Why I Build:** These aren't just side projects — they're my way of staying technically sharp while solving real problems. Each one teaches me something new that I can apply to my consulting work.
+> [!NOTE]
+> **NextCup** is my main project. It's an invite-only, completely free Coffee Chat platform that matches people at a career crossroads (job search, career switch, going abroad, grad school, MBA or PhD) with industry seniors who've been there, one real 1:1 conversation at a time. Public since May 2026 and **600+ releases** in.
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="34%" valign="top"><img src="assets/nc-match.gif" width="100%" alt="NextCup 推薦: from 316 mentors down to 4"/><br/><sub>Prototype of the v2 wait animation · fictional demo profiles</sub></td>
+<td valign="top">
 
-<div align="center">
+### ✨ New: 推薦 · AI match
 
-<img src="https://wutiger555.github.io/bubbo-s-world/assets/bubbo-DbrEGXRv.png" width="120" alt="Bubbo Logo"/>
+Describe the senior you're looking for in one sentence, e.g. *"I do semiconductor process work in Hsinchu and want to become a PM abroad"*, and NextCup comes back with **4 mentors you can book**. That's 3 close matches plus 1 deliberate wildcard from an under-seen field, and each comes with a one-line reason built from their real profile.
 
-# 🫧 Bubly
-### Your AI Social Companion | Never Forget Who Matters
+The wait animation tracks the real backend stages:
 
-<p>
-  <a href="https://apps.apple.com/app/bubly-social-assistant/id6754884488">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&releaseDate=1704067200" height="50" alt="Download on the App Store"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://wutiger555.github.io/bubbo-s-world/" target="_blank">
-    <img src="https://img.shields.io/badge/Official_Website-Visit_Now-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white" height="50"/>
-  </a>
+1. **讀你寫的**: intent extraction underlines what it understood, and the tags drop out
+2. **翻檔案**: hybrid vector + rule retrieval, then conditional filters, narrow 316 profiles down to the top 20
+3. **細讀挑人**: an LLM re-ranks those 20 (the lens keeps moving for as long as the server needs)
+4. **找到了**: the 4 picks surface as real faces and fly into their result cards
+
+<sub>MongoDB Atlas vector search ↔ on-prem EmbeddingGemma · LLM re-rank · conditions for company, city, school, language, seniority and "not…" · 78/78 eval</sub>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**What's inside**
+- Fit-based explore page tuned from 4.8 s to 0.17 s
+- Booking, rescheduling and auto-expiry with **Google Meet** spaces created automatically
+- A non-transferable "coffee bean" credit system that keeps bookings meaningful
+- AI résumé reading, shareable mentor cards with QR and OG images, and an admin console with 15 tabs
+- Bilingual (zh / en), SEO plus GEO (`llms.txt`), with a **drilled disaster-recovery failover**
+
+</td>
+<td width="50%" valign="top">
+
+**Stack**
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,cloudflare,nginx,linux&perline=7" height="40"/>
+
+React 19 · TypeScript · Vite · Tailwind v4 · TanStack Query · PocketBase hooks · Caddy + Cloudflare Tunnel · PostHog
+
+<br/>
+
+<a href="https://nextcup.tw"><img src="https://img.shields.io/badge/Visit-nextcup.tw-2B1E16?style=flat-square"/></a>
+<a href="https://nextcup.tw/en"><img src="https://img.shields.io/badge/English-nextcup.tw%2Fen-C4622D?style=flat-square"/></a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/hairloop.png" width="100%" alt="HAIRLOOP — iPhone tool for hair stylists"/>
+
+<table>
+<tr>
+<td width="34%" valign="top"><img src="assets/hl-360.gif" width="100%" alt="guided 360° capture"/></td>
+<td valign="top">
+
+**髮續 HAIRLOOP**: *為髮型設計師做的 iPhone 工具。從客人約進來，到下一次回來。*
+
+It's built for stylists who live on regulars, and it follows a stylist's whole day:
+
+- **接預約**: clients book from your public page with LINE login, and you confirm, decline or offer another time
+- **到店開工**: the moment she sits down you see last time's photos, services, formula and allergies
+- **服務與計時**: colour and perm countdowns run side by side while you take the next client
+- **剪完交付**: guided 5-angle capture (back → right → front-right → front → left); the formula stays private, and the client card goes to her LINE with no app install needed
+- **回訪提醒**: "due back, not booked yet", with messages pre-written in your own voice
+
+<img src="https://skillicons.dev/icons?i=swift,ts,cloudflare,supabase,postgres&perline=5" height="32"/><br/>
+<sub>SwiftUI (Swift 6, iOS 26) · Vision · Hono on Cloudflare Workers · Supabase Tokyo · in TestFlight with partner stylists</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/picklegang.png" width="100%" alt="Pickleball Gang — iOS pickleball game"/>
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/pg-xinyi.gif" width="100%" alt="Xinyi rooftop: special shot"/><br/><sub>🏙️ Xinyi rooftop · inferno special</sub></td>
+<td align="center" width="33%"><img src="assets/pg-rosegarden.gif" width="100%" alt="Taipei Rose Garden: smash and replay"/><br/><sub>🌹 Taipei Rose Garden · smash + replay</sub></td>
+<td align="center" width="33%"><img src="assets/pg-arena.gif" width="100%" alt="Night arena: special FX"/><br/><sub>🏟️ Night arena · FX lab</sub></td>
+</tr>
+</table>
+<p align="center"><sub>Captured straight from the Godot build (bot vs bot)</sub></p>
+
+**匹克球硬邦幫 Pickleball Gang** is a vertical, one-thumb iOS pickleball game. You play on real Taipei courts against a roster of parody pros, with the full rulebook enforced: two-bounce, kitchen volleys, serve diagonals. Matches get broadcast-style SUPER / SMASH / PERFECT callouts, slow-mo replays, a hawk-eye review and a charged **inferno drive** special. Every model and texture (players, paddles, venues) is generated from Blender and Python scripts.
+
+<img src="https://skillicons.dev/icons?i=godot,blender,py,cloudflare&perline=4" height="32"/>
+
+It's part of a small pickleball universe I'm building:
+- 🏓 **[Picklemaster Taiwan](https://picklemastertw.com)**: Taiwan's pickleball hub with a 231-court map, the 2026 tournament calendar, a glossary, and a [playable web game](https://picklemastertw.com/game)
+- 🤝 **[PIKYOO 匹友](https://pikyoo.vercel.app)**: find a court, a coach or a game, with LINE login and TWQR payments
+
+<br/>
+
+## 🛠️ Tools I built for my own workflow
+
+<table>
+<tr>
+<td width="96" align="center"><img src="https://raw.githubusercontent.com/wutiger555/quick-dispatch-for-redmine/main/src/assets/icon128.png" width="64"/></td>
+<td>
+
+**[Quick Dispatch for Redmine](https://github.com/wutiger555/quick-dispatch-for-redmine)**: a Chrome extension (MV3) that adds what Redmine is missing: bulk dispatch, personal watch lists, a "my issues" overview, pre-dispatch checks and an XML/JSON diff viewer. No server, no analytics, available in English and 繁中.
+
+</td>
+</tr>
+<tr>
+<td width="96" align="center">🤖</td>
+<td>
+
+**Agent-driven PM automation**: local meeting-minutes pipelines, issue-tracker dashboards and weekly digests pushed to LINE. The repetitive half of project management, handed to scripts and coding agents.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ⚡ Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,swift,py,go,nodejs,vite,tailwind&perline=8"/><br/>
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,cloudflare,vercel,docker,githubactions,godot&perline=8"/><br/>
+  <img src="https://skillicons.dev/icons?i=figma,blender,linux,git,vscode,notion,obsidian&perline=7"/>
 </p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PMP®_certified-5646ff?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Redmine_·_JIRA-B32024?style=flat-square&logo=redmine&logoColor=white"/>
+</p>
 
 <br/>
 
-<div align="center">
-  <img src="https://wutiger555.github.io/bubbo-s-world/assets/app-screenshot-1-Cw09YTps.png" width="90%" alt="Bubly App Interface" style="border-radius: 10px;"/>
-</div>
-
+<details>
+<summary><b>📦 Earlier projects</b></summary>
 <br/>
 
-> **"Bubly combines AI intelligence with thoughtful design to make relationship management effortless, natural, and meaningful."**
+| | |
+|---|---|
+| 🫧 **Bubly** | An AI social companion that remembers birthdays, hobbies and gift ideas, and drafts the message for you. React Native (Expo) + Firebase. My first App Store launch. |
+| 🌅 **[Aura](https://github.com/wutiger555/Aura-Your-Ambiance-Share-APP)** | Shared ambiance for long-distance couples: live weather, time zone and mood in one view. Built for my own long-distance relationship. |
+| 📸 **[Topicture](https://github.com/wutiger555/Topicture)** | Daily themed photo challenges. My first deep dive into native iOS (Swift, SwiftUI, Firebase). |
 
-**🚀 Project Codename:** [OneMillion](https://github.com/lulalabana/OneMillion)
+</details>
 
-**Bubly** (internal codename: *OneMillion*) is my flagship application, now live on the App Store! It's not just a contact manager; it's an AI-powered assistant that helps you nurture every important connection in your life.
-
-**✨ Key Features That Wow:**
-
-| 🧠 **Know Your Bubbles**                                                              | ✍️ **Craft Perfect Wishes**                                      |
-| :----------------------------------------------------------------------------------- | :-------------------------------------------------------------- |
-| Never forget a hobby, milestone, or gift idea. Bubly tracks the details that matter. | Generate personalized messages in seconds—warm, fun, or formal. |
-
-| 📅 **Never Miss a Moment**                                                                     | 🔒 **Privacy First**                                                       |
-| :-------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
-| Intelligent tracking of birthdays and anniversaries ensures you're always there to celebrate. | Your relationships are private. Bubly is built with security at its core. |
-
+<details>
+<summary><b>🧭 Path so far</b></summary>
 <br/>
-
-**🔧 Enterprise-Grade Tech Stack:**
-- **Core:** React Native (Expo) + TypeScript
-- **AI Engine:** OpenAI / Claude Integration for personalized content
-- **Backend:** Google Firebase (Auth, Firestore, Functions)
-- **CI/CD:** GitHub Actions + EAS Integration for automated delivery
-
-<div align="center">
-
-[![Repo OneMillion](https://img.shields.io/badge/GitHub-View_Source_Code_(OneMillion)-181717?style=for-the-badge&logo=github)](https://github.com/lulalabana/OneMillion)
-[![Bubbo's World](https://img.shields.io/badge/Web-Bubbo's_World-4285F4?style=for-the-badge&logo=google-earth&logoColor=white)](https://wutiger555.github.io/bubbo-s-world/)
-
-</div>
-
-<br/>
-
-</td>
-</tr>
-
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🌅 [Aura](https://github.com/wutiger555/Aura-Your-Ambiance-Share-APP)
-**Synchronized Ambiance for Couples**
-
-<br/>
-
-<a href="https://github.com/wutiger555/Aura-Your-Ambiance-Share-APP">
-  <img src="https://raw.githubusercontent.com/wutiger555/Aura-Your-Ambiance-Share-APP/1d659106c966adfc363d91cb15870fc5d4f42258/apps/mobile/assets/AuraLogo.svg" alt="Aura Logo" width="100" style="border-radius: 15px"/>
-</a>
-
-<br/><br/>
-
-**"Built for my long-distance relationship."**
-<br/>
-Real-time weather & emotion sync, blending time zones into one shared visual experience.
-
-<br/>
-
-</div>
-
-**🔧 Tech Stack:**
-- **Mobile:** React Native (Expo)
-- **Web:** React + Tailwind CSS
-- **Architecture:** Turborepo
-- **Sync:** Real-time Location Services
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/wutiger555/Aura-Your-Ambiance-Share-APP">
-    <img src="https://img.shields.io/badge/View_Project-Aura-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
-  </a>
-</div>
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 📸 [Topicture](https://github.com/wutiger555/Topicture)
-**Themed Photography Challenges**
-
-<br/>
-
-<a href="https://github.com/wutiger555/Topicture">
-  <img src="https://github.com/wutiger555/Topicture/blob/main/Topicture/Resources/Assets.xcassets/AppIcon.appiconset/1024.png?raw=true" alt="Topicture Logo" width="100" style="border-radius: 20px"/>
-</a>
-
-<br/><br/>
-
-**"My first deep dive into iOS."**
-<br/>
-A daily mission-based photography app inspiring creativity and social sharing.
-
-<br/>
-
-</div>
-
-**🔧 Tech Stack:**
-- **Native:** Swift + SwiftUI
-- **Cloud:** Firebase (Auth, Firestore)
-- **Pattern:** MVVM Architecture
-- **Features:** Core Location & Camera
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/wutiger555/Topicture">
-    <img src="https://img.shields.io/badge/View_Project-Topicture-007AFF?style=for-the-badge&logo=apple&logoColor=white"/>
-  </a>
-</div>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🛠️ Automation & Tools Showcase
-
-<div align="center">
-
-**Beyond apps, I build tools that make my (and my team's) work life easier**
-
-</div>
-
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### 📊 Dashboard Automator
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white"/>
-<br/><br/>
-Automated dashboard pulling data from Redmine to generate weekly status reports. 
-<br/>
-**Impact: Saves ~3 hours/week**
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🔄 Meeting Notes AI
-<br/>
-<img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-<br/><br/>
-AI-powered transcription & action item extraction. Auto-syncs to Notion.
-<br/>
-**Stack: Whisper + Claude API**
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 📈 Vendor KPI Tracker
-<br/>
-<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<br/><br/>
-Real-time vendor performance dashboard with automated alerting.
-<br/>
-**Stack: JIRA API + Power BI**
-
-</td>
-</tr>
-</table>
-
-## ⚡ Skills & Tech Stack
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 💼 Project Management & Consulting
-
-```yaml
-core_competencies:
-  - Vendor & Stakeholder Management
-  - Agile/Scrum (PMP® Certified)
-  - Go-Live Coordination & Risk Mitigation
-  - Technical Requirement Translation
-
-industry_experience:
-  - Core Banking Transformation
-  - Financial Services & FinTech
-  - Cross-functional Team Leadership
-
-my_edge:
-  - "Engineer brain + PM discipline"
-  - "I speak both tech and business fluently"
-  - "Automate everything that can be automated"
-```
-
-**PM Tools I Live In:**
-
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
-![Redmine](https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=Confluence&logoColor=white)
-![MS Project](https://img.shields.io/badge/MS_Project-217346?style=for-the-badge&logo=microsoft&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-050038?style=for-the-badge&logo=miro&logoColor=FFD02F)
-
-**Certifications:**
-
-🏅 **PMP® (Project Management Professional)**
-
-</td>
-<td valign="top" width="50%">
-
-### 💻 Technical Skills (Still Sharp!)
-
-**Languages I Code In:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Frameworks & Tools:**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D63F8?style=for-the-badge&logo=swift&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**AI & Automation:**
-
-![Claude](https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-
-**Cloud & DevOps:**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📈 Career Journey
-
-<div align="center">
 
 ```mermaid
 timeline
-    title From Code to Consulting
-    2019-2021 : Backend Engineer : Built scalable APIs & microservices : Learned system architecture
-    2021-2022 : Transition Period : Obtained PMP® certification : Started leading small teams
-    2022-2024 : Technical Consultant : Joined global advisory firm : Managing banking transformation
-    2024-Now : PM + Automation : Leading vendor teams : Building AI-powered tools
+    2019-2021 : Backend engineer : APIs and microservices
+    2021-2022 : PMP and first teams : Bridging tech and business
+    2022-now  : Technical consultant / PM : Core-banking transformation, vendors, go-lives
+    2025-now  : Indie builder : NextCup, HAIRLOOP, Pickleball Gang
 ```
 
-</div>
+</details>
 
-<table>
-<tr>
-<td width="33%" align="center">
+<br/>
 
-### 🔧 Backend Engineer Era
-**2019 - 2021**
+## 🤝 Let's connect
 
-Built RESTful APIs and microservices. Learned to write clean, scalable code. This foundation helps me review technical specs today.
+<a href="https://www.linkedin.com/in/%E8%87%AA%E5%9B%9E-%E5%90%B3-532109151/"><img src="assets/connect.svg" width="100%" alt="Connect with Max Wu on LinkedIn"/></a>
 
-</td>
-<td width="33%" align="center">
-
-### 🎯 Transition to PM
-**2021 - 2022**
-
-Obtained PMP® certification. Led small teams. Discovered I loved bridging tech & business.
-
-</td>
-<td width="33%" align="center">
-
-### 🚀 Technical Consulting
-**2022 - Present**
-
-Managing subsystems in Taiwan's largest core banking project. Using AI to automate PM workflows.
-
-</td>
-</tr>
-</table>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wutiger555&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=A833F7&icon_color=A833F7&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wutiger555&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=A833F7&text_color=C9D1D9"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wutiger555&theme=react&hide_border=true&background=0D1117&ring=A833F7&fire=A833F7&currStreakLabel=A833F7" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wutiger555&theme=react-dark&hide_border=true&bg_color=0D1117&color=A833F7&line=A833F7&point=FFFFFF" alt="Contribution Graph"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wutiger555&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=4" alt="Trophies"/>
-</div>
-
----
-
-## ✍️ Writing & Knowledge Sharing
-
-<div align="center">
-
-### 📝 I write about what I learn
-
-</div>
-
-<table>
-<tr>
-<td width="50%">
-
-**On Medium [@wuthmax](https://medium.com/wuthmax):**
-
-- 🤖 AI-assisted project management workflows
-- 🏦 Lessons from banking transformation projects
-- 🔄 Career transitions: Engineering → Consulting → PM
-- 🛠️ Building automation tools that actually work
-- 💡 Bridging technical and business stakeholders
-
-[![Medium](https://img.shields.io/badge/Read_on-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/wuthmax)
-
-</td>
-<td width="50%">
-
-**Topics I'm Passionate About:**
-
-```python
-writing_topics = {
-    "AI_Tools": ["Prompt engineering", "Workflow automation"],
-    "PM_Life": ["Vendor management", "Go-live coordination"],
-    "Career": ["Engineering to PM", "Staying technical"],
-    "Side_Projects": ["Building with constraints", "Time management"]
-}
-
-# I write when I learn something worth sharing
-for topic in writing_topics:
-    if lesson_learned(topic):
-        publish_article() 📝
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-**I love connecting with people who are passionate about tech, PM, or building things.**
-
-<p>
-  <a href="https://linkedin.com/in/tzu-hui-wu-532109151">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://medium.com/wuthmax">
-    <img src="https://img.shields.io/badge/Medium-Follow-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-  </a>
-  <a href="mailto:wuthmax@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/%E8%87%AA%E5%9B%9E-%E5%90%B3-532109151/"><img src="https://img.shields.io/badge/LinkedIn-Max_Wu-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:wuthmax@gmail.com"><img src="https://img.shields.io/badge/Email-wuthmax@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://medium.com/wuthmax"><img src="https://img.shields.io/badge/Medium-@wuthmax-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+  <a href="https://nextcup.tw"><img src="https://img.shields.io/badge/Coffee_chat-nextcup.tw-C4622D?style=for-the-badge&logo=buymeacoffee&logoColor=white"/></a>
 </p>
 
-</div>
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wutiger555/wutiger555/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/wutiger555/wutiger555/output/snake-light.svg" width="100%" alt="contribution snake"/>
+  </picture>
+</p>
 
-### 💡 I'm Open To:
-
-- ☕ **Coffee chats** about career transitions (Engineering → PM)
-- 🤖 **Discussing AI tools** for project management automation
-- 🚀 **Collaborating on open-source** tools for PMs
-- 🎤 **Speaking engagements** on Agile, banking projects, or AI workflows
-- 👥 **Mentorship** for engineers considering PM roles
-
-</td>
-<td width="50%" valign="top">
-
-### 🎯 Let's Talk If You're:
-
-- 🔄 **Transitioning** from engineering to PM/consulting
-- 🤖 **Exploring AI tools** to streamline your workflows
-- 🏦 **Working on** banking or FinTech transformations
-- 📊 **Building** internal tools or automation scripts
-- 💻 **Maintaining side projects** alongside a demanding job
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### 📬 Best Way to Reach Me
-
-**LinkedIn** for professional topics | **Medium** for thoughtful discussions | **Email** for everything else
-
-*I usually respond within 24-48 hours. Promise!*
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=fff&animation=twinkling"/>
-</div>
+<p align="center"><sub>Coffee chats welcome. The easiest way to find me is on <a href="https://nextcup.tw">NextCup</a> ☕</sub></p>

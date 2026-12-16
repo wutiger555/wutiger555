@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1e"/>
+      <stop offset="1" stop-color="#1a1440"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f3d9b8"/>
+      <stop offset="1" stop-color="#d8f33c"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1280" height="320" rx="24"/></clipPath>
+    <style>
+      .orb{animation:float 9s ease-in-out infinite alternate}
+      .o2{animation-duration:11s;animation-delay:-3s}
+      .o3{animation-duration:13s;animation-delay:-6s}
+      @keyframes float{from{transform:translate(0,0)}to{transform:translate(60px,-30px)}}
+      .f{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      .role{opacity:0;animation:cycle 12s infinite}
+      .r2{animation-delay:4s}.r3{animation-delay:8s}
+      @keyframes cycle{0%{opacity:0;transform:translateY(12px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-12px)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .dot{animation:pulse 2s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <circle class="orb" cx="1040" cy="60" r="160" fill="#c4622d" opacity="0.55" filter="url(#blur)"/>
+    <circle class="orb o2" cx="1180" cy="280" r="140" fill="#5646ff" opacity="0.6" filter="url(#blur)"/>
+    <circle class="orb o3" cx="820" cy="300" r="110" fill="#d8f33c" opacity="0.25" filter="url(#blur)"/>
+    <rect width="1280" height="320" fill="url(#grid)"/>
+
+    <g class="f">
+      <rect x="72" y="62" width="232" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <circle class="dot" cx="92" cy="77" r="5" fill="#3ddc84"/>
+      <text x="106" y="82" font-size="14" fill="#cfd3e6" letter-spacing="0.5">shipping side projects · Taipei</text>
+
+      <text x="68" y="178" font-size="88" font-weight="800" fill="url(#name)" letter-spacing="-2">Max Wu</text>
+
+      <text x="72" y="232" font-size="26" fill="#8b90a8">I'm a</text>
+      <g font-size="26" font-weight="700">
+        <text class="role" x="140" y="232" fill="#f3d9b8">technical PM by day.</text>
+        <text class="role r2" x="140" y="232" fill="#d8f33c">product builder by night.</text>
+        <text class="role r3" x="140" y="232" fill="#a99bff">automating everything in between.</text>
+      </g>
+      <text x="72" y="276" font-size="15" fill="#6d7290" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">$ ls ./now  →  nextcup  hairloop  pickle-gang<tspan class="cur" fill="#d8f33c"> ▍</tspan></text>
+    </g>
+
+    <g class="f" transform="translate(880 92)">
+      <rect width="320" height="150" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="24" y="38" font-size="13" fill="#8b90a8" letter-spacing="1.5">NOW SHIPPING</text>
+      <circle cx="30" cy="66" r="6" fill="#c4622d"/><text x="46" y="71" font-size="16" fill="#ffffff">NextCup</text><text x="296" y="71" font-size="13" fill="#3ddc84" text-anchor="end">live</text>
+      <circle cx="30" cy="96" r="6" fill="#b98a5e"/><text x="46" y="101" font-size="16" fill="#ffffff">HAIRLOOP</text><text x="296" y="101" font-size="13" fill="#f3d9b8" text-anchor="end">testflight</text>
+      <circle cx="30" cy="126" r="6" fill="#d8f33c"/><text x="46" y="131" font-size="16" fill="#ffffff">Pickleball Gang</text><text x="296" y="131" font-size="13" fill="#a99bff" text-anchor="end">prototype</text>
+    </g>
+  </g>
+</svg>
