@@ -5,6 +5,9 @@
 <div align="center">
 
 <a href="https://nextcup.tw"><img src="https://img.shields.io/badge/NextCup-nextcup.tw-C4622D?style=for-the-badge&logo=buymeacoffee&logoColor=white"/></a>
+<a href="https://hairloop.app"><img src="https://img.shields.io/badge/HAIRLOOP-hairloop.app-8A5A38?style=for-the-badge&logo=apple&logoColor=white"/></a>
+<a href="https://picklemastertw.com"><img src="https://img.shields.io/badge/Picklemaster-picklemastertw.com-2A7A52?style=for-the-badge"/></a>
+<br/>
 <a href="https://www.linkedin.com/in/%E8%87%AA%E5%9B%9E-%E5%90%B3-532109151/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://medium.com/wuthmax"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
 <a href="mailto:wuthmax@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -16,114 +19,203 @@
 
 I'm a backend engineer turned PMP-certified technical PM. By day I coordinate vendors, test cycles and go-lives on a large core-banking transformation in Taiwan. By night I build products end to end: design, code, infra, launch, support.
 
-These days most of that happens with AI coding agents beside me, which is how one person keeps three products moving.
+Most of that happens with AI coding agents beside me, which is how one person keeps three products moving.
+
+| | What it is | Where it stands · Jan 2027 |
+|---|---|---|
+| ☕ **[NextCup](#-nextcup)** | Free 1:1 coffee chats with people who've walked your path | **Live** · 2,100+ members · iOS app being readied for App Store review |
+| 💇 **[HAIRLOOP](#-hairloop-髮續)** | An iPhone studio for hair stylists | **TestFlight** (internal) · backend and site in production |
+| 🏓 **[Pickleball Gang](#-pickleball-gang-匹克球硬邦幫)** | One-thumb pickleball with online doubles | **TestFlight** (internal) · public beta in Apple review |
 
 <br/>
 
-## ☕ Now shipping
+## ☕ NextCup
 
-<a href="https://nextcup.tw"><img src="assets/nextcup.png" width="100%" alt="NextCup — invite-only coffee chat community"/></a>
+<a href="https://nextcup.tw"><img src="assets/nextcup.webp" width="100%" alt="NextCup — invite-only coffee chat community"/></a>
 
-> [!NOTE]
-> **NextCup** is my main project. It's an invite-only, completely free Coffee Chat platform that matches people at a career crossroads (job search, career switch, going abroad, grad school, MBA or PhD) with industry seniors who've been there, one real 1:1 conversation at a time. Public since May 2026 and **600+ releases** in.
+An invite-only, completely free platform that matches people at a career crossroads (job search, career switch, going abroad, grad school, MBA or PhD) with seniors who've been there, one real conversation at a time.
 
 <table>
 <tr>
-<td width="34%" valign="top"><img src="assets/nc-match.gif" width="100%" alt="NextCup 推薦: from 316 mentors down to 4"/><br/><sub>Prototype of the v2 wait animation · fictional demo profiles</sub></td>
+<td align="center" width="25%"><b>2,148</b><br/><sub>members</sub></td>
+<td align="center" width="25%"><b>229</b><br/><sub>coffee chats completed</sub></td>
+<td align="center" width="25%"><b>195 days</b><br/><sub>from member #1 to #2,000</sub></td>
+<td align="center" width="25%"><b>600+</b><br/><sub>releases shipped</sub></td>
+</tr>
+</table>
+<p align="center"><sub>As of 1 Jan 2027, from the public <a href="https://nextcup.tw/2000">milestone page</a></sub></p>
+
+<table>
+<tr>
+<td width="34%" valign="top"><img src="assets/nc-match.gif" width="100%" alt="AI match narrowing 316 mentors down to 4"/><br/><sub>Design prototype of the wait animation · fictional profiles</sub></td>
 <td valign="top">
 
-### ✨ New: 推薦 · AI match
+### AI match, in the iOS app
 
-Describe the senior you're looking for in one sentence, e.g. *"I do semiconductor process work in Hsinchu and want to become a PM abroad"*, and NextCup comes back with **4 mentors you can book**. That's 3 close matches plus 1 deliberate wildcard from an under-seen field, and each comes with a one-line reason built from their real profile.
+Say who you're looking for in one sentence, e.g. *"I do semiconductor process work in Hsinchu and want to become a PM abroad"*. You get **4 mentors you can book**: 3 close matches and 1 deliberate pick from an under-seen field.
 
-The wait animation tracks the real backend stages:
-
-1. **讀你寫的**: intent extraction underlines what it understood, and the tags drop out
-2. **翻檔案**: hybrid vector + rule retrieval, then conditional filters, narrow 316 profiles down to the top 20
-3. **細讀挑人**: an LLM re-ranks those 20 (the lens keeps moving for as long as the server needs)
-4. **找到了**: the 4 picks surface as real faces and fly into their result cards
-
-<sub>MongoDB Atlas vector search ↔ on-prem EmbeddingGemma · LLM re-rank · conditions for company, city, school, language, seniority and "not…" · 78/78 eval</sub>
+- **The model chooses, it doesn't write.** Each reason quotes a sentence from the mentor's own profile, so nothing about a person is made up.
+- **Retrieval is self-hosted.** EmbeddingGemma-300m on my own server replaced a hosted embedding API and vector database. I ran both side by side on 36 blind-scored queries first: same match quality, one less outside dependency.
+- **Measured before it shipped.** 78/78 on the eval set, 9.6 s median end to end.
+- **Consent first.** The app asks before any text goes to an AI provider, and you can revoke it.
 
 </td>
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+```mermaid
+flowchart LR
+    A["One sentence"] --> B["Input guard<br/>same code in app and server"]
+    B --> C["LLM extracts intent<br/>role · place · school · 'not…'"]
+    C --> D["Vector search<br/>EmbeddingGemma"]
+    C --> E["Rules<br/>hard conditions + fit score"]
+    D --> F["Top 20"]
+    E --> F
+    F --> G["LLM re-rank"]
+    G --> H["3 close + 1 wildcard<br/>quoted reasons"]
+```
 
-**What's inside**
-- Fit-based explore page tuned from 4.8 s to 0.17 s
-- Booking, rescheduling and auto-expiry with **Google Meet** spaces created automatically
-- A non-transferable "coffee bean" credit system that keeps bookings meaningful
-- AI résumé reading, shareable mentor cards with QR and OG images, and an admin console with 15 tabs
-- Bilingual (zh / en), SEO plus GEO (`llms.txt`), with a **drilled disaster-recovery failover**
+### Pro window · a page worth sharing
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/nc-window.webp" width="100%" alt="Four Pro window templates: badge, card, cover and poster"/>
 
-**Stack**
+Every mentor gets a public page with live open slots, in four templates. The badge is a real 3D lanyard: drag it or tilt the phone and it swings. <sub>(fictional profile shown)</sub>
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,cloudflare,nginx,linux&perline=7" height="40"/>
-
-React 19 · TypeScript · Vite · Tailwind v4 · TanStack Query · PocketBase hooks · Caddy + Cloudflare Tunnel · PostHog
-
+<details>
+<summary><b>🔧 Under the hood</b></summary>
 <br/>
 
+- **Booking engine**: slots, rescheduling and expiry, with Google Meet rooms created automatically. If nobody answers, it suggests other mentors on the same topic instead of leaving you waiting.
+- **Coffee beans**: a non-transferable credit that keeps requests meaningful without charging anyone.
+- **Resilience**: the database streams to object storage continuously, a warm standby sits in another region, and the full failover has been drilled. The AI services are mirrored there too.
+- **Operations**: one admin console in 9 groups, showing live system health, traffic and AI usage.
+- **Trust and safety**: report, block, content filtering, and account deletion that also revokes the Apple sign-in token.
+- **Speed and reach**: explore page tuned from 4.8 s to 0.17 s, fully bilingual (zh / en), SEO plus GEO (`llms.txt`).
+
+**Web** React 19 · TypeScript · Vite · Tailwind v4 · TanStack Query<br/>
+**iOS** Expo SDK 58 · React Native 0.88 · expo-router<br/>
+**Backend** PocketBase hooks · Litestream · Caddy · Cloudflare Tunnel and R2 · PostHog
+
+</details>
+
+<p>
 <a href="https://nextcup.tw"><img src="https://img.shields.io/badge/Visit-nextcup.tw-2B1E16?style=flat-square"/></a>
 <a href="https://nextcup.tw/en"><img src="https://img.shields.io/badge/English-nextcup.tw%2Fen-C4622D?style=flat-square"/></a>
-
-</td>
-</tr>
-</table>
+</p>
 
 <br/>
 
-<img src="assets/hairloop.png" width="100%" alt="HAIRLOOP — iPhone tool for hair stylists"/>
+## 💇 HAIRLOOP 髮續
+
+<a href="https://hairloop.app"><img src="assets/hairloop.webp" width="100%" alt="HAIRLOOP — iPhone studio for hair stylists"/></a>
+
+*為髮型設計師做的 iPhone 工具。從客人約進來，到下一次回來。* Built for stylists who live on regulars, it follows a client from booking to the next visit.
+
+<img src="assets/hl-day.webp" width="100%" alt="A client's visit in five screens: book, time, capture, hand over, return"/>
 
 <table>
 <tr>
-<td width="34%" valign="top"><img src="assets/hl-360.gif" width="100%" alt="guided 360° capture"/></td>
+<td width="34%" valign="top"><img src="assets/hl-360.gif" width="100%" alt="guided five-angle capture"/></td>
 <td valign="top">
 
-**髮續 HAIRLOOP**: *為髮型設計師做的 iPhone 工具。從客人約進來，到下一次回來。*
+### A camera that knows how to photograph hair
 
-It's built for stylists who live on regulars, and it follows a stylist's whole day:
+Before-and-after photos only help if the angle matches, so the app does the matching.
 
-- **接預約**: clients book from your public page with LINE login, and you confirm, decline or offer another time
-- **到店開工**: the moment she sits down you see last time's photos, services, formula and allergies
-- **服務與計時**: colour and perm countdowns run side by side while you take the next client
-- **剪完交付**: guided 5-angle capture (back → right → front-right → front → left); the formula stays private, and the client card goes to her LINE with no app install needed
-- **回訪提醒**: "due back, not booked yet", with messages pre-written in your own voice
-
-<img src="https://skillicons.dev/icons?i=swift,ts,cloudflare,supabase,postgres&perline=5" height="32"/><br/>
-<sub>SwiftUI (Swift 6, iOS 26) · Vision · Hono on Cloudflare Workers · Supabase Tokyo · in TestFlight with partner stylists</sub>
+- Five guided angles, and the shutter fires by itself once **angle, light and steadiness** all hold for 0.6 s
+- Last visit's silhouette is overlaid so this one lines up
+- Background removal and alignment run **on the iPhone** with Vision and CoreMotion
 
 </td>
 </tr>
 </table>
 
+### The rest of the chair
+
+- **Safety**: client allergies are checked against dye ingredients such as PPD, and bleach history is asked before colour
+- **Product shelf**: 271 professional products from 61 brands, ready to log in a formula
+- **Timers**: colour and perm countdowns run side by side, on the Lock Screen and in the Dynamic Island
+- **Client card**: opens from a QR code or LINE, no install needed; the formula stays private to the stylist
+
+<details>
+<summary><b>🔧 Under the hood</b></summary>
 <br/>
 
-<img src="assets/picklegang.png" width="100%" alt="Pickleball Gang — iOS pickleball game"/>
+- **Swift packages with a hard boundary**: `HairCore` (image geometry) and `HairKit` (business rules) depend only on Foundation, so they're tested on Linux without a Mac. The app layer stays thin.
+- **Works offline**: capture and notes are saved on the phone first and resent when the network is back.
+- **One API contract**: OpenAPI generates the server types, and local tests run on PGlite, a real Postgres in-process.
+- **Around 900 automated tests**, 44 database migrations, and daily backups whose restore has been rehearsed.
+- **Almost no third-party code** in the iOS app: Vision, ActivityKit, AlarmKit and Liquid Glass come from the system.
+
+SwiftUI · Swift 6 · iOS 26 · Hono on Cloudflare Workers · Supabase Postgres (Tokyo) · LINE Login and messaging
+
+</details>
+
+<p>
+<a href="https://hairloop.app"><img src="https://img.shields.io/badge/Visit-hairloop.app-2A211B?style=flat-square"/></a>
+<a href="https://hairloop.app/guide"><img src="https://img.shields.io/badge/Handbook-hairloop.app%2Fguide-A5633A?style=flat-square"/></a>
+</p>
+
+<br/>
+
+## 🏓 Pickleball Gang 匹克球硬邦幫
+
+<a href="https://picklemastertw.com/pickle-gang/"><img src="assets/picklegang.webp" width="100%" alt="Pickleball Gang — iOS pickleball game"/></a>
+
+A vertical, one-thumb iOS game with the real rulebook: two-bounce, kitchen volleys, serve diagonals, and the shots people actually argue about, like the Erne and the around-the-post.
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/pg-xinyi.gif" width="100%" alt="Xinyi rooftop: special shot"/><br/><sub>🏙️ Xinyi rooftop · inferno special</sub></td>
-<td align="center" width="33%"><img src="assets/pg-rosegarden.gif" width="100%" alt="Taipei Rose Garden: smash and replay"/><br/><sub>🌹 Taipei Rose Garden · smash + replay</sub></td>
-<td align="center" width="33%"><img src="assets/pg-arena.gif" width="100%" alt="Night arena: special FX"/><br/><sub>🏟️ Night arena · FX lab</sub></td>
+<td align="center" width="33%"><img src="assets/pg-fire.webp" width="100%" alt="Charged fire special in the night arena"/><br/><sub>🔥 Night arena · charged special</sub></td>
+<td align="center" width="33%"><img src="assets/pg-atp.webp" width="100%" alt="Around-the-post shot at the riverside courts"/><br/><sub>↪️ Riverside · around-the-post</sub></td>
+<td align="center" width="33%"><img src="assets/pg-duo.webp" width="100%" alt="Doubles at Taichung Station"/><br/><sub>👥 Taichung Station · doubles</sub></td>
 </tr>
 </table>
-<p align="center"><sub>Captured straight from the Godot build (bot vs bot)</sub></p>
+<p align="center"><sub>Rendered straight from the Godot build, bot vs bot</sub></p>
 
-**匹克球硬邦幫 Pickleball Gang** is a vertical, one-thumb iOS pickleball game. You play on real Taipei courts against a roster of parody pros, with the full rulebook enforced: two-bounce, kitchen volleys, serve diagonals. Matches get broadcast-style SUPER / SMASH / PERFECT callouts, slow-mo replays, a hawk-eye review and a charged **inferno drive** special. Every model and texture (players, paddles, venues) is generated from Blender and Python scripts.
+### Seven venues, six of them real
 
-<img src="https://skillicons.dev/icons?i=godot,blender,py,cloudflare&perline=4" height="32"/>
+<img src="assets/pg-courts.webp" width="100%" alt="Tour of the in-game courts"/>
 
-It's part of a small pickleball universe I'm building:
-- 🏓 **[Picklemaster Taiwan](https://picklemastertw.com)**: Taiwan's pickleball hub with a 231-court map, the 2026 tournament calendar, a glossary, and a [playable web game](https://picklemastertw.com/game)
-- 🤝 **[PIKYOO 匹友](https://pikyoo.vercel.app)**: find a court, a coach or a game, with LINE login and TWQR payments
+Taipei's Rose Garden, a Xinyi rooftop and Youth Park; the riverside courts at Metropolitan Park; the solar-roofed courts in Lukang; the second floor of Taichung Station; and one night arena I made up. Blender and Python scripts generate every one of them.
+
+### Swings without motion capture
+
+<img src="assets/pg-motion.webp" width="100%" alt="Two-handed backhand broken down: hips, then chest, then paddle head"/>
+
+I wrote the motion tool myself. This two-handed backhand fires in the order a coach would ask for: **髖 hips** peak 0.083 s before contact, **胸 chest** at 0.033 s, **拍頭 paddle head** at 0.013 s. All 196 clips are checked frame by frame for clothing that clips through the body and feet that slide.
+
+<details>
+<summary><b>🔧 Under the hood</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    P["iPhones<br/>no account needed"] --> W["Cloudflare Worker<br/>matchmaking"]
+    W --> G["Headless Godot<br/>authoritative match"]
+    B["Bots<br/>fill empty seats after 20 s"] --> G
+    G -->|"state · dropped seats held 30 s"| P
+```
+
+- **Deterministic simulation**: the same seed always plays the same match, which makes physics bugs reproducible.
+- **Server-authoritative doubles**: the server runs the same game code as the phone, and you play a bot while you queue.
+- **Around-the-post physics** verified over 1,632 contact points.
+- **Modes**: singles, doubles, an 8-player knockout world tour, skill drills, and rated matches with Game Center.
+- **Gear nerdery**: 14 paddles with adjustable core thickness and weight, plus first-person paddle cleaning and grip wrapping.
+- **Replays**: TV-style landing review, and slow-motion highlights you can export as vertical video.
+
+Godot 4.7 · GDScript · Blender · Python · Cloudflare Workers · Game Center · iCloud
+
+</details>
+
+<br/>
+
+## 🌏 The pickleball universe around it
+
+<a href="https://picklemastertw.com"><img src="assets/picklemaster.webp" width="100%" alt="Picklemaster Taiwan home page and court map"/></a>
+
+- 🗺️ **[Picklemaster Taiwan](https://picklemastertw.com)** · [source](https://github.com/wutiger555/picklemaster-tw): rebuilt in January 2027 as one 3D court world. 231 courts with open-now and weather, walk-in 3D venues, technique breakdowns, scoring and bracket tools, and a [web game](https://picklemastertw.com/game). Selected court and player models are free to download under CC BY 4.0.
+- 🤝 **[PIKYOO 匹友](https://pikyoo.vercel.app)**: find a court, a coach or a game. A working demo on sample data for now.
 
 <br/>
 
@@ -189,7 +281,7 @@ timeline
     2019-2021 : Backend engineer : APIs and microservices
     2021-2022 : PMP and first teams : Bridging tech and business
     2022-now  : Technical consultant / PM : Core-banking transformation, vendors, go-lives
-    2025-now  : Indie builder : NextCup, HAIRLOOP, Pickleball Gang
+    2025-now  : Indie builder : NextCup, HAIRLOOP, Pickleball Gang, Picklemaster
 ```
 
 </details>
