@@ -17,9 +17,9 @@
 
 <br/>
 
-I'm a backend engineer turned PMP-certified technical PM. By day I coordinate vendors, test cycles and go-lives on a large core-banking transformation in Taiwan. By night I build products end to end: design, code, infra, launch, support.
+I'm a backend engineer turned PMP-certified technical PM. By day I keep complex software projects on track. By night I build products end to end: design, code, infra, launch, support.
 
-Most of that happens with AI coding agents beside me, which is how one person keeps three products moving.
+The night work happens with AI coding agents beside me, which is how one person keeps three products moving.
 
 | | What it is | Where it stands · Jan 2027 |
 |---|---|---|
@@ -241,6 +241,83 @@ My other deep end, done with a Taiwanese maker of entrance flooring: turn a flat
 
 <br/>
 
+## 🗂️ AI for project management, with the evidence attached
+
+A language model will happily write a confident status update from a misheard number. So I designed a project-management workflow around one question: **how do you know that's true?** AI does the listening, searching and drafting. Every claim keeps its source, and a person makes the call.
+
+### The whole system on one page
+
+<img src="assets/pm-arch.webp" width="100%" alt="Animated architecture: speech, documents and tasks are made checkable, remembered as topic pages, used to answer, draft and watch, then pass an automatic check, a fresh reviewer and a person before going out"/>
+
+Follow the dots. Information comes in at the top left, gets checked, and is remembered by topic. Drafts leave through three gates at the bottom. The two dashed lines do the teaching: weak drafts are sent back, and a person's corrections become standing rules.
+
+### 🎧 Hear it twice
+
+<img src="assets/pm-speech.webp" width="100%" alt="Two speech models transcribe one clip; they disagree on fifteen or fifty, and a person settles it"/>
+
+Two different speech models, primed with the topic's vocabulary, transcribe the same clip. A script lists every number they disagree on and every spot where a model got stuck in a loop. Open items from last time are looked up in the new notes, so nothing quietly drops off.
+
+### ⚖️ Know which source wins
+
+<img src="assets/pm-weigh.webp" width="100%" alt="Four scattered sources are ranked, the answer cites the top two, and the conflicting remark is shown separately"/>
+
+Ask a question and the answer arrives with citations. A written record beats a meeting decision, which beats a passing remark, which beats the AI's own inference. When sources disagree, you see the disagreement.
+
+### 🏓 See whose move it is
+
+<img src="assets/pm-board.webp" width="100%" alt="A board replays twelve days: cards move between three groups, one turns amber after eight days, another unlocks when its prerequisite is done"/>
+
+Most boards show status. This one shows who has the ball and for how long. When a prerequisite finishes, whatever was waiting on it is marked ready.
+
+### 🔍 Three gates before anything goes out
+
+<img src="assets/pm-gate.webp" width="100%" alt="A draft is scanned by a script, then by a reviewer, corrected twice, and approved by a person"/>
+
+A script catches banned phrases and formatting. Then a fresh agent gets only the finished piece and the rules, none of the reasoning behind it, and hunts for claims without a source. A person has the last word.
+
+<details>
+<summary><b>More moving parts: stale-picture alerts, the daily rhythm, and one update from start to finish</b></summary>
+<br/>
+
+**When a source changes, everything built on it raises a hand.** Charts and summaries remember what they were based on, and ask to be checked again when it moves.
+
+<img src="assets/pm-stale.webp" width="100%" alt="A signed plan changes; the picture, chart and summary based on it are flagged, then checked one by one"/>
+
+**It tidies up before the day starts.** Each session is condensed to one page, and the next one opens with a short map instead of the whole archive.
+
+<img src="assets/pm-day.webp" width="100%" alt="A day from before dawn to evening: overnight tidy-up, a session opening with a short map, and a correction saved as a rule"/>
+
+**One update, start to finish**
+
+```mermaid
+sequenceDiagram
+    actor P as Person
+    participant A as Drafting agent
+    participant K as Topic pages
+    participant C as Auto check
+    participant R as Fresh reviewer
+    P->>A: What changed this week?
+    A->>K: Search by topic
+    K-->>A: Facts with source and rank
+    A->>C: Draft
+    C-->>A: Banned phrase, fix it
+    A->>C: Draft 2
+    C->>R: Result and rules only
+    R-->>A: One claim has no source
+    A->>R: Source added
+    R->>P: Ready to read
+    P->>K: Correction saved as a rule
+    P->>P: Approve and send
+```
+
+**Rules first, language model second.** "Who should look at this?" starts with a transparent scoring model anyone can read and adjust. The language model adds judgement on top, and if it's unavailable the rules still answer.
+
+</details>
+
+<sub>The method is described in general terms. Everything pictured is invented: a fictional project, opening a town library.</sub>
+
+<br/>
+
 ## 🛠️ Tools I built for my own workflow
 
 <table>
@@ -249,14 +326,6 @@ My other deep end, done with a Taiwanese maker of entrance flooring: turn a flat
 <td>
 
 **[Quick Dispatch for Redmine](https://github.com/wutiger555/quick-dispatch-for-redmine)**: a Chrome extension (MV3) that adds what Redmine is missing: bulk dispatch, personal watch lists, a "my issues" overview, pre-dispatch checks and an XML/JSON diff viewer. No server, no analytics, available in English and 繁中.
-
-</td>
-</tr>
-<tr>
-<td width="96" align="center">🤖</td>
-<td>
-
-**Agent-driven PM automation**: local meeting-minutes pipelines, issue-tracker dashboards and weekly digests pushed to LINE. The repetitive half of project management, handed to scripts and coding agents.
 
 </td>
 </tr>
@@ -302,7 +371,7 @@ My other deep end, done with a Taiwanese maker of entrance flooring: turn a flat
 timeline
     2019-2021 : Backend engineer : APIs and microservices
     2021-2022 : PMP and first teams : Bridging tech and business
-    2022-now  : Technical consultant / PM : Core-banking transformation, vendors, go-lives
+    2022-now  : Technical PM : Complex software delivery
     2025-now  : Indie builder : NextCup, HAIRLOOP, Pickleball Gang, Picklemaster
 ```
 
