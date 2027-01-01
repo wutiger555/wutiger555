@@ -23,9 +23,10 @@ Most of that happens with AI coding agents beside me, which is how one person ke
 
 | | What it is | Where it stands · Jan 2027 |
 |---|---|---|
-| ☕ **[NextCup](#-nextcup)** | Free 1:1 coffee chats with people who've walked your path | **Live** · 2,100+ members · iOS app being readied for App Store review |
+| ☕ **[NextCup](#-nextcup)** | Free 1:1 coffee chats with people who've walked your path | **Live** · 2,100+ members · iOS app heading to App Store review |
 | 💇 **[HAIRLOOP](#-hairloop-髮續)** | An iPhone studio for hair stylists | **TestFlight** (internal) · backend and site in production |
 | 🏓 **[Pickleball Gang](#-pickleball-gang-匹克球硬邦幫)** | One-thumb pickleball with online doubles | **TestFlight** (internal) · public beta in Apple review |
+| 📐 **[Modelling lab](#-3d-modelling-and-building-analysis)** | Drawings and open data turned into 3D you can question | **In development** · private build |
 
 <br/>
 
@@ -65,7 +66,7 @@ Say who you're looking for in one sentence, e.g. *"I do semiconductor process wo
 
 ```mermaid
 flowchart LR
-    A["One sentence"] --> B["Input guard<br/>same code in app and server"]
+    A["One sentence"] --> B["Input check"]
     B --> C["LLM extracts intent<br/>role · place · school · 'not…'"]
     C --> D["Vector search<br/>EmbeddingGemma"]
     C --> E["Rules<br/>hard conditions + fit score"]
@@ -87,14 +88,13 @@ Every mentor gets a public page with live open slots, in four templates. The bad
 
 - **Booking engine**: slots, rescheduling and expiry, with Google Meet rooms created automatically. If nobody answers, it suggests other mentors on the same topic instead of leaving you waiting.
 - **Coffee beans**: a non-transferable credit that keeps requests meaningful without charging anyone.
-- **Resilience**: the database streams to object storage continuously, a warm standby sits in another region, and the full failover has been drilled. The AI services are mirrored there too.
-- **Operations**: one admin console in 9 groups, showing live system health, traffic and AI usage.
+- **Resilience**: continuous off-site backups and a standby site, with the failover actually rehearsed.
 - **Trust and safety**: report, block, content filtering, and account deletion that also revokes the Apple sign-in token.
 - **Speed and reach**: explore page tuned from 4.8 s to 0.17 s, fully bilingual (zh / en), SEO plus GEO (`llms.txt`).
 
 **Web** React 19 · TypeScript · Vite · Tailwind v4 · TanStack Query<br/>
 **iOS** Expo SDK 58 · React Native 0.88 · expo-router<br/>
-**Backend** PocketBase hooks · Litestream · Caddy · Cloudflare Tunnel and R2 · PostHog
+**Backend** PocketBase · Cloudflare · PostHog
 
 </details>
 
@@ -144,7 +144,7 @@ Before-and-after photos only help if the angle matches, so the app does the matc
 - **Swift packages with a hard boundary**: `HairCore` (image geometry) and `HairKit` (business rules) depend only on Foundation, so they're tested on Linux without a Mac. The app layer stays thin.
 - **Works offline**: capture and notes are saved on the phone first and resent when the network is back.
 - **One API contract**: OpenAPI generates the server types, and local tests run on PGlite, a real Postgres in-process.
-- **Around 900 automated tests**, 44 database migrations, and daily backups whose restore has been rehearsed.
+- **Around 900 automated tests**, and daily backups whose restore has been rehearsed.
 - **Almost no third-party code** in the iOS app: Vision, ActivityKit, AlarmKit and Liquid Glass come from the system.
 
 SwiftUI · Swift 6 · iOS 26 · Hono on Cloudflare Workers · Supabase Postgres (Tokyo) · LINE Login and messaging
@@ -193,8 +193,8 @@ I wrote the motion tool myself. This two-handed backhand fires in the order a co
 flowchart LR
     P["iPhones<br/>no account needed"] --> W["Cloudflare Worker<br/>matchmaking"]
     W --> G["Headless Godot<br/>authoritative match"]
-    B["Bots<br/>fill empty seats after 20 s"] --> G
-    G -->|"state · dropped seats held 30 s"| P
+    B["Bots<br/>fill empty seats"] --> G
+    G -->|"state, with reconnect"| P
 ```
 
 - **Deterministic simulation**: the same seed always plays the same match, which makes physics bugs reproducible.
@@ -216,6 +216,28 @@ Godot 4.7 · GDScript · Blender · Python · Cloudflare Workers · Game Center 
 
 - 🗺️ **[Picklemaster Taiwan](https://picklemastertw.com)** · [source](https://github.com/wutiger555/picklemaster-tw): rebuilt in January 2027 as one 3D court world. 231 courts with open-now and weather, walk-in 3D venues, technique breakdowns, scoring and bracket tools, and a [web game](https://picklemastertw.com/game). Selected court and player models are free to download under CC BY 4.0.
 - 🤝 **[PIKYOO 匹友](https://pikyoo.vercel.app)**: find a court, a coach or a game. A working demo on sample data for now.
+
+<br/>
+
+## 📐 3D modelling and building analysis
+
+My other deep end, done with a Taiwanese maker of entrance flooring: turn a flat drawing and a street address into something you can walk around, cut open and question.
+
+<img src="assets/bim-film.webp" width="100%" alt="A 2D profile drawing becomes an aluminium extrusion, then carpet fibres, falling grit, and the mat rolling up"/>
+
+**One drawing in, everything out.** The part is rebuilt in Python from the vector lines of its 2D drawing. That single parametric model exports to engineering CAD (STEP), the browser (GLB) and this film. Tests lay the model back over the original drawing and check that no two parts collide.
+
+**No scene was placed by hand.** Every carpet fibre is a real curve, the grit is simulated against the true cross-section, and the edit, score and voice-over are scripts too.
+
+<img src="assets/bim-steps.webp" width="100%" alt="Three views: a 3D map of Taiwan, a generated building entrance, and a cross-section"/>
+
+**Reading a building from open data.** For each site it pulls 30-year rainfall, distance to the sea, nearby roads, green space and construction, then rates water, grit and foot traffic. The rules are fixed and every rating shows its reasons, so you can argue with it. It then draws an entrance to match: trees where there's a park, cones where there's a building site.
+
+**Green-building thinking, early.** Entrance design earns attention in LEED, WELL and Fitwel because dirt stopped at the door never becomes indoor dust. The tools check things like the common 3 m walk-off length while the layout is still easy to change.
+
+**Where it's heading**: swapping assumptions for on-site measurements, so a model keeps learning from the real building, and producing the drawings and evidence a green-building submission asks for.
+
+<sub>Ratings are estimates from public data, not site surveys or certification results. Map data © OpenStreetMap contributors (ODbL) · Sentinel-2 cloudless 2016 by EOX (CC BY 4.0) · shoe scan from Google Scanned Objects (CC BY 4.0, modified)</sub>
 
 <br/>
 
