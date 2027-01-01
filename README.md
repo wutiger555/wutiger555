@@ -168,7 +168,7 @@ A vertical, one-thumb iOS game with the real rulebook: two-bounce, kitchen volle
 <tr>
 <td align="center" width="33%"><img src="assets/pg-fire.webp" width="100%" alt="Charged fire special in the night arena"/><br/><sub>🔥 Night arena · charged special</sub></td>
 <td align="center" width="33%"><img src="assets/pg-atp.webp" width="100%" alt="Around-the-post shot at the riverside courts"/><br/><sub>↪️ Riverside · around-the-post</sub></td>
-<td align="center" width="33%"><img src="assets/pg-duo.webp" width="100%" alt="Doubles at Taichung Station"/><br/><sub>👥 Taichung Station · doubles</sub></td>
+<td align="center" width="33%"><img src="assets/pg-duo.webp" width="100%" alt="Doubles at Taichung Station"/><br/><sub>👥 Taichung Station · doubles at the net</sub></td>
 </tr>
 </table>
 <p align="center"><sub>Rendered straight from the Godot build, bot vs bot</sub></p>
