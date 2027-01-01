@@ -57,7 +57,7 @@
       <text x="24" y="38" font-size="13" fill="#8b90a8" letter-spacing="1.5">NOW SHIPPING</text>
       <circle cx="30" cy="66" r="6" fill="#c4622d"/><text x="46" y="71" font-size="16" fill="#ffffff">NextCup</text><text x="296" y="71" font-size="13" fill="#3ddc84" text-anchor="end">live</text>
       <circle cx="30" cy="96" r="6" fill="#b98a5e"/><text x="46" y="101" font-size="16" fill="#ffffff">HAIRLOOP</text><text x="296" y="101" font-size="13" fill="#f3d9b8" text-anchor="end">testflight</text>
-      <circle cx="30" cy="126" r="6" fill="#d8f33c"/><text x="46" y="131" font-size="16" fill="#ffffff">Pickleball Gang</text><text x="296" y="131" font-size="13" fill="#a99bff" text-anchor="end">prototype</text>
+      <circle cx="30" cy="126" r="6" fill="#d8f33c"/><text x="46" y="131" font-size="16" fill="#ffffff">Pickleball Gang</text><text x="296" y="131" font-size="13" fill="#f3d9b8" text-anchor="end">testflight</text>
     </g>
   </g>
 </svg>
