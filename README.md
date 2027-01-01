@@ -64,17 +64,7 @@ Say who you're looking for in one sentence, e.g. *"I do semiconductor process wo
 </tr>
 </table>
 
-```mermaid
-flowchart LR
-    A["One sentence"] --> B["Input check"]
-    B --> C["LLM extracts intent<br/>role · place · school · 'not…'"]
-    C --> D["Vector search<br/>EmbeddingGemma"]
-    C --> E["Rules<br/>hard conditions + fit score"]
-    D --> F["Top 20"]
-    E --> F
-    F --> G["LLM re-rank"]
-    G --> H["3 close + 1 wildcard<br/>quoted reasons"]
-```
+<img src="assets/flow-nc-match.webp" width="100%" alt="One sentence passes an input check, an LLM reads the intent, vector search and rules each narrow the field to 20 candidates, and an LLM re-rank picks 3 close mentors and 1 wildcard with quoted reasons"/>
 
 ### Pro window · a page worth sharing
 
@@ -189,13 +179,7 @@ I wrote the motion tool myself. This two-handed backhand fires in the order a co
 <summary><b>🔧 Under the hood</b></summary>
 <br/>
 
-```mermaid
-flowchart LR
-    P["iPhones<br/>no account needed"] --> W["Cloudflare Worker<br/>matchmaking"]
-    W --> G["Headless Godot<br/>authoritative match"]
-    B["Bots<br/>fill empty seats"] --> G
-    G -->|"state, with reconnect"| P
-```
+<img src="assets/flow-pg-online.webp" width="100%" alt="iPhones reach a Cloudflare Worker for matchmaking, a headless Godot server runs the match, bots fill empty seats, and match state flows back with reconnect"/>
 
 - **Deterministic simulation**: the same seed always plays the same match, which makes physics bugs reproducible.
 - **Server-authoritative doubles**: the server runs the same game code as the phone, and you play a bot while you queue.
@@ -289,26 +273,7 @@ A script catches banned phrases and formatting. Then a fresh agent gets only the
 
 **One update, start to finish**
 
-```mermaid
-sequenceDiagram
-    actor P as Person
-    participant A as Drafting agent
-    participant K as Topic pages
-    participant C as Auto check
-    participant R as Fresh reviewer
-    P->>A: What changed this week?
-    A->>K: Search by topic
-    K-->>A: Facts with source and rank
-    A->>C: Draft
-    C-->>A: Banned phrase, fix it
-    A->>C: Draft 2
-    C->>R: Result and rules only
-    R-->>A: One claim has no source
-    A->>R: Source added
-    R->>P: Ready to read
-    P->>K: Correction saved as a rule
-    P->>P: Approve and send
-```
+<img src="assets/flow-pm-update.webp" width="100%" alt="One update from question to approval: search, draft, automatic check, fresh review, and a person approving"/>
 
 **Rules first, language model second.** "Who should look at this?" starts with a transparent scoring model anyone can read and adjust. The language model adds judgement on top, and if it's unavailable the rules still answer.
 
@@ -367,13 +332,7 @@ sequenceDiagram
 <summary><b>🧭 Path so far</b></summary>
 <br/>
 
-```mermaid
-timeline
-    2019-2021 : Backend engineer : APIs and microservices
-    2021-2022 : PMP and first teams : Bridging tech and business
-    2022-now  : Technical PM : Complex software delivery
-    2025-now  : Indie builder : NextCup, HAIRLOOP, Pickleball Gang, Picklemaster
-```
+<img src="assets/flow-path.webp" width="100%" alt="2019 to 2021 backend engineer; 2021 to 2022 PMP and first teams; 2022 to now technical PM; 2025 to now indie builder"/>
 
 </details>
 
